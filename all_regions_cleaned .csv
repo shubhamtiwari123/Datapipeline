@@ -1,0 +1,411 @@
+Region,NAICS_Code,NAICS_Type,Industry,Total_TBtu,Net_Electricity_MkWh,Residual_Fuel_Oil_Mbbl,Distillate_Fuel_Oil_Mbbl,Natural_Gas_Bcf,HGL_excl_NatGas_Mbbl,Coal_Mst,Coke_and_Breeze_Mst,Other_TBtu,Shipments_Onsite_TBtu
+Total United States,311,Sector,Food,1161.0,91975.0,,3.0,650.0,2.0,2.0,,102.0,
+Total United States,3112,Sub-sector,Grain and Oilseed Milling,247.0,14710.0,,,144.0,,1.0,0.0,27.0,
+Total United States,311221,Sub-sector,Wet Corn Milling,111.0,6013.0,0.0,,59.0,,1.0,0.0,18.0,0.0
+Total United States,31131,Sub-sector,Sugar Manufacturing,107.0,1143.0,,,32.0,,1.0,,39.0,0.0
+Total United States,3114,Sub-sector,Fruit and Vegetable Preserving and Specialty Food,130.0,9928.0,,,90.0,,0.0,0.0,1.0,0.0
+Total United States,3115,Sub-sector,Dairy Product,124.0,11504.0,,,78.0,,0.0,0.0,1.0,0.0
+Total United States,3116,Sub-sector,Animal Slaughtering and Processing,278.0,31687.0,,1.0,145.0,,0.0,0.0,15.0,0.0
+Total United States,312,Sector,Beverage and Tobacco Products,118.0,14260.0,,,52.0,,,0.0,,0.0
+Total United States,3121,Sub-sector,Beverages,111.0,13494.0,,,48.0,,,0.0,,0.0
+Total United States,3122,Sub-sector,Tobacco,7.0,766.0,,,4.0,,0.0,0.0,,0.0
+Total United States,313,Sector,Textile Mills,64.0,10881.0,,,22.0,,,0.0,1.0,0.0
+Total United States,314,Sector,Textile Product Mills,22.0,2858.0,0.0,,11.0,,,0.0,,0.0
+Total United States,315,Sector,Apparel,4.0,724.0,0.0,,2.0,,,0.0,,0.0
+Total United States,316,Sector,Leather and Allied Products,2.0,226.0,0.0,,1.0,,0.0,0.0,,0.0
+Total United States,321,Sector,Wood Products,388.0,20702.0,,2.0,65.0,1.0,,0.0,233.0,0.0
+Total United States,321113,Sub-sector,Sawmills,161.0,7212.0,,1.0,17.0,,0.0,0.0,114.0,0.0
+Total United States,3212,Sub-sector,"Veneer, Plywood, and Engineered Woods",139.0,6710.0,,,30.0,,,0.0,83.0,0.0
+Total United States,321219,Sub-sector,Reconstituted Wood Products,78.0,4289.0,,,20.0,,0.0,0.0,42.0,0.0
+Total United States,3219,Sub-sector,Other Wood Products,79.0,6325.0,,,15.0,,,0.0,35.0,0.0
+Total United States,322,Sector,Paper,2041.0,50995.0,1.0,1.0,554.0,1.0,3.0,0.0,1223.0,0.0
+Total United States,322110,Sub-sector,Pulp Mills,292.0,1593.0,,,39.0,,,0.0,242.0,0.0
+Total United States,322121,Sub-sector,"Paper Mills, except Newsprint",698.0,15509.0,1.0,,218.0,,2.0,0.0,375.0,0.0
+Total United States,322122,Sub-sector,Newsprint Mills,35.0,4946.0,0.0,,5.0,,0.0,0.0,12.0,0.0
+Total United States,322130,Sub-sector,Paperboard Mills,897.0,16308.0,,,227.0,,1.0,0.0,588.0,0.0
+Total United States,323,Sector,Printing and Related Support,60.0,10043.0,,,24.0,,0.0,0.0,,0.0
+Total United States,324,Sector,Petroleum and Coal Products,4245.0,52035.0,1.0,2.0,1040.0,5.0,8.0,0.0,2952.0,159.0
+Total United States,324110,Sub-sector,Petroleum Refineries,3375.0,48497.0,,1.0,958.0,4.0,0.0,0.0,2192.0,0.0
+Total United States,324121,Sub-sector,Asphalt Paving Mixture and Block,475.0,1378.0,,1.0,40.0,1.0,,0.0,416.0,0.0
+Total United States,324122,Sub-sector,Asphalt Shingle and Coating Materials,272.0,930.0,,,13.0,,0.0,0.0,257.0,
+Total United States,324191,Sub-sector,Petroleum Lubricating Oil and Grease Products,26.0,1340.0,0.0,,20.0,,0.0,0.0,1.0,
+Total United States,324199,Sub-sector,Other Petroleum and Coal Products,97.0,-110.0,0.0,,8.0,,8.0,0.0,85.0,155.0
+Total United States,325,Sector,Chemicals,7141.0,146846.0,7.0,2.0,3115.0,882.0,6.0,,965.0,583.0
+Total United States,325110,Sub-sector,Petrochemicals,1461.0,6946.0,0.0,,296.0,386.0,0.0,0.0,347.0,422.0
+Total United States,325120,Sub-sector,Industrial Gases,291.0,21611.0,0.0,,235.0,,0.0,0.0,4.0,30.0
+Total United States,325180,Sub-sector,Other Basic Inorganic Chemicals,555.0,29720.0,7.0,,254.0,16.0,2.0,,57.0,0.0
+Total United States,325193,Sub-sector,Ethyl Alcohol,453.0,10721.0,0.0,,347.0,,2.0,0.0,12.0,0.0
+Total United States,325194,Sub-sector,"Cyclic Crudes, Intermediate and Gum and Wood Chemicals",233.0,3141.0,0.0,,116.0,19.0,,0.0,30.0,9.0
+Total United States,325199,Sub-sector,Other Basic Organic Chemicals,1366.0,18970.0,,,575.0,127.0,2.0,0.0,333.0,88.0
+Total United States,325211,Sub-sector,Plastics Materials and Resins,1675.0,16884.0,0.0,,441.0,,,0.0,,34.0
+Total United States,325212,Sub-sector,Synthetic Rubber,38.0,1386.0,0.0,,19.0,1.0,,0.0,9.0,0.0
+Total United States,325220,Sub-sector,Artificial and Synthetic Fibers and Filaments,33.0,2694.0,0.0,,22.0,,,0.0,,0.0
+Total United States,325311,Sub-sector,Nitrogenous Fertilizers,614.0,5131.0,0.0,,,,0.0,0.0,,0.0
+Total United States,325312,Sub-sector,Phosphatic Fertilizers,37.0,,,,28.0,,,0.0,,0.0
+Total United States,3254,Sub-sector,Pharmaceuticals and Medicines,115.0,10442.0,0.0,,61.0,,,0.0,16.0,0.0
+Total United States,325412,Sub-sector,Pharmaceutical Preparation,67.0,6121.0,0.0,,30.0,,,0.0,14.0,0.0
+Total United States,325992,Sub-sector,"Photographic Film, Paper, Plate, and Chemicals",8.0,921.0,,,3.0,,0.0,0.0,2.0,0.0
+Total United States,326,Sector,Plastics and Rubber Products,257.0,49342.0,,,81.0,1.0,0.0,0.0,,0.0
+Total United States,327,Sector,Nonmetallic Mineral Products,846.0,37953.0,,4.0,337.0,1.0,9.0,,149.0,0.0
+Total United States,327120,Sub-sector,Clay Building Material and Refractories,47.0,1769.0,0.0,,35.0,,,0.0,1.0,0.0
+Total United States,327211,Sub-sector,Flat Glass,47.0,1419.0,0.0,,40.0,,,0.0,1.0,0.0
+Total United States,327212,Sub-sector,Other Pressed and Blown Glass and Glassware,31.0,2135.0,0.0,,22.0,,0.0,0.0,1.0,0.0
+Total United States,327213,Sub-sector,Glass Containers,54.0,3447.0,0.0,,41.0,,0.0,0.0,,0.0
+Total United States,327215,Sub-sector,Glass Products from Purchased Glass,22.0,3675.0,0.0,,9.0,,0.0,0.0,,0.0
+Total United States,327310,Sub-sector,Cements,296.0,11444.0,0.0,,56.0,,5.0,,90.0,0.0
+Total United States,327410,Sub-sector,Lime,106.0,1384.0,0.0,,18.0,,3.0,,17.0,0.0
+Total United States,327420,Sub-sector,Gypsum,59.0,1541.0,0.0,,50.0,,0.0,0.0,,0.0
+Total United States,327993,Sub-sector,Mineral Wool,33.0,3110.0,0.0,,21.0,,,,,0.0
+Total United States,331,Sector,Primary Metals,1511.0,112848.0,,1.0,658.0,1.0,13.0,10.0,30.0,125.0
+Total United States,331110,Sub-sector,Iron and Steel Mills and Ferroalloys,1047.0,55633.0,,1.0,436.0,,13.0,10.0,17.0,125.0
+Total United States,3312,Sub-sector,Steel Products from Purchased Steel,53.0,6915.0,0.0,,25.0,,,,1.0,0.0
+Total United States,3313,Sub-sector,Alumina and Aluminum,217.0,26260.0,0.0,,113.0,,0.0,0.0,10.0,
+Total United States,331314,Sub-sector,Secondary Smelting and Alloying of Aluminum,21.0,780.0,0.0,,18.0,,0.0,0.0,,0.0
+Total United States,331315,Sub-sector,"Aluminum Sheet, Plate and Foils",72.0,5377.0,0.0,,52.0,,0.0,0.0,,
+Total United States,331318,Sub-sector,"Other Aluminum Rolling, Drawing and Extruding",24.0,1917.0,0.0,,17.0,,0.0,0.0,,0.0
+Total United States,3314,Sub-sector,"Nonferrous Metals, except Aluminum",100.0,13274.0,0.0,,41.0,,,,3.0,0.0
+Total United States,331410,Sub-sector,Nonferrous Metal (except Aluminum) Smelting and Refining,48.0,7887.0,0.0,,16.0,,,,1.0,0.0
+Total United States,3315,Sub-sector,Foundries,93.0,10766.0,,,44.0,,,,,0.0
+Total United States,331511,Sub-sector,Iron Foundries,41.0,5197.0,0.0,,12.0,,,,,0.0
+Total United States,331523,Sub-sector,Nonferrous Metal Die-Casting Foundries,22.0,2078.0,,,14.0,,0.0,0.0,,0.0
+Total United States,331524,Sub-sector,"Aluminum Foundries, except Die-Casting",9.0,788.0,0.0,,6.0,,0.0,0.0,,0.0
+Total United States,332,Sector,Fabricated Metal Products,257.0,36281.0,0.0,,122.0,1.0,,0.0,2.0,0.0
+Total United States,333,Sector,Machinery,148.0,23556.0,,,59.0,1.0,,0.0,1.0,0.0
+Total United States,334,Sector,Computer and Electronic Products,110.0,22221.0,,,32.0,,0.0,0.0,1.0,0.0
+Total United States,334413,Sub-sector,Semiconductors and Related Devices,54.0,11612.0,,,13.0,,0.0,0.0,,0.0
+Total United States,335,Sector,"Electrical Equip., Appliances, and Components",85.0,11045.0,,,35.0,,0.0,0.0,10.0,0.0
+Total United States,336,Sector,Transportation Equipment,348.0,50479.0,,1.0,154.0,1.0,0.0,,8.0,0.0
+Total United States,336111,Sub-sector,Automobiles,34.0,4026.0,0.0,,18.0,,0.0,0.0,2.0,0.0
+Total United States,336112,Sub-sector,Light Trucks and Utility Vehicles,41.0,4238.0,0.0,,24.0,,0.0,0.0,1.0,0.0
+Total United States,3364,Sub-sector,Aerospace Product and Parts,66.0,9678.0,,,27.0,,0.0,0.0,4.0,0.0
+Total United States,336411,Sub-sector,Aircraft,17.0,2722.0,0.0,,6.0,,0.0,0.0,2.0,0.0
+Total United States,337,Sector,Furniture and Related Products,37.0,4672.0,0.0,,15.0,,,0.0,5.0,0.0
+Total United States,339,Sector,Miscellaneous,61.0,9571.0,0.0,,25.0,,,0.0,1.0,0.0
+Northeast Census Region,311,Sector,Food,81.0,7833.0,,,47.0,,0.0,0.0,,0.0
+Northeast Census Region,3112,Sub-sector,Grain and Oilseed Milling,4.0,497.0,0.0,,2.0,,0.0,0.0,0.0,0.0
+Northeast Census Region,311221,Sub-sector,Wet Corn Milling,,15.0,0.0,0.0,,,0.0,0.0,0.0,0.0
+Northeast Census Region,31131,Sub-sector,Sugar Manufacturing,2.0,4.0,0.0,,2.0,,0.0,0.0,0.0,0.0
+Northeast Census Region,3114,Sub-sector,Fruit and Vegetable Preserving and Specialty Food,12.0,790.0,,,8.0,,0.0,0.0,,0.0
+Northeast Census Region,3115,Sub-sector,Dairy Product,17.0,1459.0,,,11.0,,0.0,0.0,,0.0
+Northeast Census Region,3116,Sub-sector,Animal Slaughtering and Processing,11.0,1101.0,0.0,,7.0,,0.0,0.0,,0.0
+Northeast Census Region,312,Sector,Beverage and Tobacco Products,13.0,1675.0,,,7.0,,0.0,0.0,,0.0
+Northeast Census Region,3121,Sub-sector,Beverages,12.0,1648.0,,,6.0,,0.0,0.0,,0.0
+Northeast Census Region,3122,Sub-sector,Tobacco,1.0,28.0,,,1.0,,0.0,0.0,,0.0
+Northeast Census Region,313,Sector,Textile Mills,6.0,571.0,0.0,,4.0,,0.0,0.0,,0.0
+Northeast Census Region,314,Sector,Textile Product Mills,2.0,322.0,0.0,,1.0,,,0.0,,0.0
+Northeast Census Region,315,Sector,Apparel,1.0,151.0,0.0,0.0,1.0,,,0.0,0.0,0.0
+Northeast Census Region,316,Sector,Leather and Allied Products,1.0,49.0,0.0,,,,0.0,0.0,0.0,0.0
+Northeast Census Region,321,Sector,Wood Products,52.0,1487.0,,,5.0,,,0.0,39.0,0.0
+Northeast Census Region,321113,Sub-sector,Sawmills,8.0,379.0,,,,,0.0,0.0,6.0,0.0
+Northeast Census Region,3212,Sub-sector,"Veneer, Plywood, and Engineered Woods",29.0,269.0,,,2.0,,,0.0,27.0,0.0
+Northeast Census Region,321219,Sub-sector,Reconstituted Wood Products,17.0,196.0,,,2.0,,0.0,0.0,15.0,0.0
+Northeast Census Region,3219,Sub-sector,Other Wood Products,13.0,817.0,,,3.0,,,0.0,,0.0
+Northeast Census Region,322,Sector,Paper,193.0,4429.0,,,77.0,,,0.0,87.0,0.0
+Northeast Census Region,322110,Sub-sector,Pulp Mills,,251.0,,,4.0,,0.0,0.0,,0.0
+Northeast Census Region,322121,Sub-sector,"Paper Mills, except Newsprint",120.0,973.0,,,49.0,,,0.0,55.0,0.0
+Northeast Census Region,322122,Sub-sector,Newsprint Mills,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Northeast Census Region,322130,Sub-sector,Paperboard Mills,23.0,1454.0,,,15.0,,0.0,0.0,3.0,0.0
+Northeast Census Region,323,Sector,Printing and Related Support,9.0,1588.0,,,3.0,,0.0,0.0,,0.0
+Northeast Census Region,324,Sector,Petroleum and Coal Products,264.0,2611.0,,,41.0,,0.0,0.0,210.0,0.0
+Northeast Census Region,324110,Sub-sector,Petroleum Refineries,136.0,2119.0,,,29.0,,0.0,0.0,99.0,0.0
+Northeast Census Region,324121,Sub-sector,Asphalt Paving Mixture and Block,90.0,281.0,,,8.0,,0.0,0.0,78.0,0.0
+Northeast Census Region,324122,Sub-sector,Asphalt Shingle and Coating Materials,35.0,90.0,0.0,,1.0,,0.0,0.0,33.0,0.0
+Northeast Census Region,324191,Sub-sector,Petroleum Lubricating Oil and Grease Products,1.0,45.0,0.0,,,,0.0,0.0,,0.0
+Northeast Census Region,324199,Sub-sector,Other Petroleum and Coal Products,2.0,76.0,0.0,,2.0,,0.0,0.0,,0.0
+Northeast Census Region,325,Sector,Chemicals,173.0,11275.0,,,112.0,,,0.0,12.0,1.0
+Northeast Census Region,325110,Sub-sector,Petrochemicals,,17.0,0.0,,,,0.0,0.0,,0.0
+Northeast Census Region,325120,Sub-sector,Industrial Gases,12.0,2777.0,0.0,0.0,2.0,,0.0,0.0,1.0,1.0
+Northeast Census Region,325180,Sub-sector,Other Basic Inorganic Chemicals,13.0,1619.0,0.0,,6.0,,0.0,0.0,2.0,0.0
+Northeast Census Region,325193,Sub-sector,Ethyl Alcohol,7.0,170.0,0.0,,7.0,,0.0,0.0,,0.0
+Northeast Census Region,325194,Sub-sector,"Cyclic Crudes, Intermediate and Gum and Wood Chemicals",3.0,107.0,0.0,0.0,2.0,0.0,0.0,0.0,,0.0
+Northeast Census Region,325199,Sub-sector,Other Basic Organic Chemicals,58.0,1502.0,,,44.0,,,0.0,2.0,0.0
+Northeast Census Region,325211,Sub-sector,Plastics Materials and Resins,,825.0,0.0,,4.0,,0.0,0.0,,0.0
+Northeast Census Region,325212,Sub-sector,Synthetic Rubber,,18.0,0.0,,,,0.0,0.0,,0.0
+Northeast Census Region,325220,Sub-sector,Artificial and Synthetic Fibers and Filaments,,35.0,0.0,,,,0.0,0.0,,0.0
+Northeast Census Region,325311,Sub-sector,Nitrogenous Fertilizers,1.0,24.0,0.0,,,,0.0,0.0,,0.0
+Northeast Census Region,325312,Sub-sector,Phosphatic Fertilizers,,1.0,0.0,,0.0,,0.0,0.0,0.0,0.0
+Northeast Census Region,3254,Sub-sector,Pharmaceuticals and Medicines,32.0,2371.0,0.0,,22.0,,0.0,0.0,1.0,0.0
+Northeast Census Region,325412,Sub-sector,Pharmaceutical Preparation,13.0,1360.0,0.0,,8.0,,0.0,0.0,,0.0
+Northeast Census Region,325992,Sub-sector,"Photographic Film, Paper, Plate, and Chemicals",4.0,412.0,,,1.0,,0.0,0.0,2.0,0.0
+Northeast Census Region,326,Sector,Plastics and Rubber Products,28.0,4763.0,0.0,,10.0,,0.0,0.0,,0.0
+Northeast Census Region,327,Sector,Nonmetallic Mineral Products,88.0,3875.0,0.0,1.0,50.0,,,0.0,13.0,0.0
+Northeast Census Region,327120,Sub-sector,Clay Building Material and Refractories,6.0,213.0,0.0,,3.0,,,0.0,,0.0
+Northeast Census Region,327211,Sub-sector,Flat Glass,4.0,123.0,0.0,0.0,4.0,,0.0,0.0,0.0,0.0
+Northeast Census Region,327212,Sub-sector,Other Pressed and Blown Glass and Glassware,5.0,416.0,0.0,,4.0,,0.0,0.0,,0.0
+Northeast Census Region,327213,Sub-sector,Glass Containers,7.0,461.0,0.0,,6.0,,0.0,0.0,,0.0
+Northeast Census Region,327215,Sub-sector,Glass Products from Purchased Glass,3.0,289.0,0.0,,2.0,,0.0,0.0,,0.0
+Northeast Census Region,327310,Sub-sector,Cements,24.0,810.0,0.0,,15.0,,,0.0,4.0,0.0
+Northeast Census Region,327410,Sub-sector,Lime,5.0,55.0,0.0,,3.0,0.0,,0.0,,0.0
+Northeast Census Region,327420,Sub-sector,Gypsum,6.0,138.0,0.0,,6.0,,0.0,0.0,0.0,0.0
+Northeast Census Region,327993,Sub-sector,Mineral Wool,3.0,129.0,0.0,,2.0,,0.0,0.0,0.0,0.0
+Northeast Census Region,331,Sector,Primary Metals,159.0,10918.0,0.0,,70.0,,6.0,,3.0,85.0
+Northeast Census Region,331110,Sub-sector,Iron and Steel Mills and Ferroalloys,113.0,6305.0,0.0,,43.0,,6.0,,2.0,85.0
+Northeast Census Region,3312,Sub-sector,Steel Products from Purchased Steel,4.0,481.0,0.0,,2.0,,,,,0.0
+Northeast Census Region,3313,Sub-sector,Alumina and Aluminum,20.0,1547.0,0.0,,14.0,,0.0,0.0,,0.0
+Northeast Census Region,331314,Sub-sector,Secondary Smelting and Alloying of Aluminum,1.0,24.0,0.0,,,,0.0,0.0,0.0,0.0
+Northeast Census Region,331315,Sub-sector,"Aluminum Sheet, Plate and Foils",9.0,579.0,0.0,,7.0,,0.0,0.0,,0.0
+Northeast Census Region,331318,Sub-sector,"Other Aluminum Rolling, Drawing and Extruding",5.0,281.0,0.0,,4.0,,0.0,0.0,,0.0
+Northeast Census Region,3314,Sub-sector,"Nonferrous Metals, except Aluminum",14.0,1573.0,0.0,,7.0,,0.0,,1.0,0.0
+Northeast Census Region,331410,Sub-sector,Nonferrous Metal (except Aluminum) Smelting and Refining,1.0,123.0,0.0,0.0,,,0.0,0.0,0.0,0.0
+Northeast Census Region,3315,Sub-sector,Foundries,8.0,1012.0,0.0,,4.0,,,,,0.0
+Northeast Census Region,331511,Sub-sector,Iron Foundries,3.0,464.0,0.0,,1.0,,,,,0.0
+Northeast Census Region,331523,Sub-sector,Nonferrous Metal Die-Casting Foundries,1.0,93.0,0.0,0.0,1.0,,0.0,0.0,,0.0
+Northeast Census Region,331524,Sub-sector,"Aluminum Foundries, except Die-Casting",1.0,82.0,0.0,,,,0.0,0.0,,0.0
+Northeast Census Region,332,Sector,Fabricated Metal Products,47.0,6099.0,0.0,,23.0,,0.0,0.0,,0.0
+Northeast Census Region,333,Sector,Machinery,15.0,2219.0,,,6.0,,,0.0,,0.0
+Northeast Census Region,334,Sector,Computer and Electronic Products,24.0,4350.0,,,8.0,,0.0,0.0,1.0,0.0
+Northeast Census Region,334413,Sub-sector,Semiconductors and Related Devices,6.0,1020.0,,,2.0,,0.0,0.0,,0.0
+Northeast Census Region,335,Sector,"Electrical Equip., Appliances, and Components",12.0,1527.0,0.0,,6.0,,0.0,0.0,,0.0
+Northeast Census Region,336,Sector,Transportation Equipment,34.0,,,,16.0,,0.0,0.0,,0.0
+Northeast Census Region,336111,Sub-sector,Automobiles,,1.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0
+Northeast Census Region,336112,Sub-sector,Light Trucks and Utility Vehicles,,1.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0
+Northeast Census Region,3364,Sub-sector,Aerospace Product and Parts,9.0,845.0,,,6.0,,0.0,0.0,,0.0
+Northeast Census Region,336411,Sub-sector,Aircraft,1.0,169.0,0.0,,1.0,,0.0,0.0,,0.0
+Northeast Census Region,337,Sector,Furniture and Related Products,5.0,577.0,0.0,,2.0,,0.0,0.0,,0.0
+Northeast Census Region,339,Sector,Miscellaneous,17.0,2168.0,0.0,,8.0,,0.0,0.0,,0.0
+Midwest Census Region,311,Sector,Food,487.0,33101.0,,,295.0,,2.0,,21.0,
+Midwest Census Region,3112,Sub-sector,Grain and Oilseed Milling,189.0,10506.0,,,112.0,,1.0,0.0,17.0,
+Midwest Census Region,311221,Sub-sector,Wet Corn Milling,100.0,5563.0,0.0,,55.0,,,0.0,13.0,0.0
+Midwest Census Region,31131,Sub-sector,Sugar Manufacturing,36.0,608.0,,,8.0,,1.0,,,0.0
+Midwest Census Region,3114,Sub-sector,Fruit and Vegetable Preserving and Specialty Food,33.0,3657.0,0.0,,19.0,,0.0,0.0,,0.0
+Midwest Census Region,3115,Sub-sector,Dairy Product,48.0,4353.0,,,31.0,,0.0,0.0,,0.0
+Midwest Census Region,3116,Sub-sector,Animal Slaughtering and Processing,89.0,7588.0,,,59.0,,0.0,0.0,1.0,0.0
+Midwest Census Region,312,Sector,Beverage and Tobacco Products,29.0,1480.0,,,12.0,,0.0,0.0,,0.0
+Midwest Census Region,3121,Sub-sector,Beverages,29.0,1479.0,,,12.0,,0.0,0.0,,0.0
+Midwest Census Region,3122,Sub-sector,Tobacco,,1.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0
+Midwest Census Region,313,Sector,Textile Mills,2.0,301.0,0.0,,1.0,,0.0,0.0,,0.0
+Midwest Census Region,314,Sector,Textile Product Mills,1.0,143.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0
+Midwest Census Region,315,Sector,Apparel,,70.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0
+Midwest Census Region,316,Sector,Leather and Allied Products,1.0,107.0,0.0,,1.0,,0.0,0.0,,0.0
+Midwest Census Region,321,Sector,Wood Products,39.0,3001.0,,,10.0,,0.0,0.0,13.0,0.0
+Midwest Census Region,321113,Sub-sector,Sawmills,6.0,448.0,,,1.0,,0.0,0.0,4.0,0.0
+Midwest Census Region,3212,Sub-sector,"Veneer, Plywood, and Engineered Woods",12.0,771.0,0.0,,4.0,,0.0,0.0,6.0,0.0
+Midwest Census Region,321219,Sub-sector,Reconstituted Wood Products,8.0,519.0,0.0,,3.0,,0.0,0.0,3.0,0.0
+Midwest Census Region,3219,Sub-sector,Other Wood Products,19.0,1741.0,0.0,,5.0,,0.0,0.0,4.0,0.0
+Midwest Census Region,322,Sector,Paper,274.0,13496.0,,,107.0,,1.0,0.0,103.0,0.0
+Midwest Census Region,322110,Sub-sector,Pulp Mills,2.0,249.0,0.0,,1.0,,0.0,0.0,,0.0
+Midwest Census Region,322121,Sub-sector,"Paper Mills, except Newsprint",172.0,5212.0,,,52.0,,1.0,0.0,88.0,0.0
+Midwest Census Region,322122,Sub-sector,Newsprint Mills,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Midwest Census Region,322130,Sub-sector,Paperboard Mills,54.0,2779.0,,,27.0,,,0.0,15.0,0.0
+Midwest Census Region,323,Sector,Printing and Related Support,26.0,3786.0,0.0,,13.0,,0.0,0.0,,0.0
+Midwest Census Region,324,Sector,Petroleum and Coal Products,792.0,10453.0,,1.0,131.0,1.0,6.0,0.0,532.0,34.0
+Midwest Census Region,324110,Sub-sector,Petroleum Refineries,484.0,9786.0,0.0,,113.0,1.0,0.0,0.0,328.0,0.0
+Midwest Census Region,324121,Sub-sector,Asphalt Paving Mixture and Block,126.0,257.0,,,10.0,,0.0,0.0,113.0,0.0
+Midwest Census Region,324122,Sub-sector,Asphalt Shingle and Coating Materials,,275.0,,,4.0,,0.0,0.0,,0.0
+Midwest Census Region,324191,Sub-sector,Petroleum Lubricating Oil and Grease Products,3.0,194.0,0.0,,2.0,,0.0,0.0,,0.0
+Midwest Census Region,324199,Sub-sector,Other Petroleum and Coal Products,,-59.0,0.0,,2.0,,6.0,0.0,,34.0
+Midwest Census Region,325,Sector,Chemicals,993.0,38470.0,,,619.0,29.0,,0.0,70.0,3.0
+Midwest Census Region,325110,Sub-sector,Petrochemicals,,3.0,0.0,,,,0.0,0.0,0.0,0.0
+Midwest Census Region,325120,Sub-sector,Industrial Gases,26.0,6549.0,0.0,0.0,6.0,,0.0,0.0,0.0,2.0
+Midwest Census Region,325180,Sub-sector,Other Basic Inorganic Chemicals,48.0,3783.0,,,21.0,,0.0,0.0,,0.0
+Midwest Census Region,325193,Sub-sector,Ethyl Alcohol,416.0,9712.0,0.0,,315.0,,2.0,0.0,11.0,0.0
+Midwest Census Region,325194,Sub-sector,"Cyclic Crudes, Intermediate and Gum and Wood Chemicals",7.0,287.0,0.0,,2.0,,,0.0,3.0,0.0
+Midwest Census Region,325199,Sub-sector,Other Basic Organic Chemicals,72.0,4011.0,0.0,,40.0,,,0.0,,0.0
+Midwest Census Region,325211,Sub-sector,Plastics Materials and Resins,,,0.0,,31.0,,,0.0,,
+Midwest Census Region,325212,Sub-sector,Synthetic Rubber,2.0,178.0,0.0,,1.0,,0.0,0.0,,0.0
+Midwest Census Region,325220,Sub-sector,Artificial and Synthetic Fibers and Filaments,1.0,74.0,0.0,0.0,,,0.0,0.0,0.0,0.0
+Midwest Census Region,325311,Sub-sector,Nitrogenous Fertilizers,142.0,1774.0,0.0,,,,0.0,0.0,,0.0
+Midwest Census Region,325312,Sub-sector,Phosphatic Fertilizers,,8.0,0.0,,,,0.0,0.0,0.0,0.0
+Midwest Census Region,3254,Sub-sector,Pharmaceuticals and Medicines,35.0,3305.0,0.0,,20.0,,,0.0,2.0,0.0
+Midwest Census Region,325412,Sub-sector,Pharmaceutical Preparation,24.0,2130.0,0.0,,14.0,,,0.0,2.0,0.0
+Midwest Census Region,325992,Sub-sector,"Photographic Film, Paper, Plate, and Chemicals",,52.0,0.0,,,,0.0,0.0,,0.0
+Midwest Census Region,326,Sector,Plastics and Rubber Products,110.0,21719.0,0.0,,34.0,,0.0,0.0,,0.0
+Midwest Census Region,327,Sector,Nonmetallic Mineral Products,238.0,11435.0,0.0,1.0,87.0,,3.0,,44.0,0.0
+Midwest Census Region,327120,Sub-sector,Clay Building Material and Refractories,9.0,285.0,0.0,,7.0,,,0.0,,0.0
+Midwest Census Region,327211,Sub-sector,Flat Glass,16.0,462.0,0.0,,14.0,,0.0,0.0,,0.0
+Midwest Census Region,327212,Sub-sector,Other Pressed and Blown Glass and Glassware,10.0,496.0,0.0,,8.0,,0.0,0.0,,0.0
+Midwest Census Region,327213,Sub-sector,Glass Containers,15.0,945.0,0.0,,11.0,,0.0,0.0,,0.0
+Midwest Census Region,327215,Sub-sector,Glass Products from Purchased Glass,9.0,1721.0,0.0,,3.0,,0.0,0.0,,0.0
+Midwest Census Region,327310,Sub-sector,Cements,76.0,3096.0,0.0,,6.0,,1.0,,29.0,0.0
+Midwest Census Region,327410,Sub-sector,Lime,46.0,467.0,0.0,,9.0,,1.0,,7.0,0.0
+Midwest Census Region,327420,Sub-sector,Gypsum,10.0,264.0,0.0,,9.0,,0.0,0.0,,0.0
+Midwest Census Region,327993,Sub-sector,Mineral Wool,13.0,1292.0,0.0,,8.0,,0.0,,,0.0
+Midwest Census Region,331,Sector,Primary Metals,846.0,41574.0,,,340.0,,,10.0,13.0,24.0
+Midwest Census Region,331110,Sub-sector,Iron and Steel Mills and Ferroalloys,675.0,20012.0,,,260.0,,,10.0,10.0,24.0
+Midwest Census Region,3312,Sub-sector,Steel Products from Purchased Steel,22.0,2294.0,0.0,,13.0,,,0.0,,0.0
+Midwest Census Region,3313,Sub-sector,Alumina and Aluminum,62.0,8608.0,0.0,,28.0,,0.0,0.0,3.0,0.0
+Midwest Census Region,331314,Sub-sector,Secondary Smelting and Alloying of Aluminum,9.0,300.0,0.0,,8.0,,0.0,0.0,,0.0
+Midwest Census Region,331315,Sub-sector,"Aluminum Sheet, Plate and Foils",19.0,1564.0,0.0,,13.0,,0.0,0.0,,0.0
+Midwest Census Region,331318,Sub-sector,"Other Aluminum Rolling, Drawing and Extruding",8.0,698.0,0.0,,5.0,,0.0,0.0,,0.0
+Midwest Census Region,3314,Sub-sector,"Nonferrous Metals, except Aluminum",28.0,4097.0,0.0,,11.0,,0.0,,,0.0
+Midwest Census Region,331410,Sub-sector,Nonferrous Metal (except Aluminum) Smelting and Refining,12.0,2472.0,0.0,,3.0,,0.0,,,0.0
+Midwest Census Region,3315,Sub-sector,Foundries,59.0,6563.0,,,27.0,,,,,0.0
+Midwest Census Region,331511,Sub-sector,Iron Foundries,28.0,3252.0,0.0,,8.0,,,,,0.0
+Midwest Census Region,331523,Sub-sector,Nonferrous Metal Die-Casting Foundries,14.0,1348.0,,,9.0,,0.0,0.0,,0.0
+Midwest Census Region,331524,Sub-sector,"Aluminum Foundries, except Die-Casting",5.0,458.0,0.0,,3.0,,0.0,0.0,,0.0
+Midwest Census Region,332,Sector,Fabricated Metal Products,124.0,18470.0,0.0,,56.0,,0.0,0.0,,0.0
+Midwest Census Region,333,Sector,Machinery,73.0,9656.0,0.0,,35.0,1.0,0.0,0.0,,0.0
+Midwest Census Region,334,Sector,Computer and Electronic Products,15.0,3191.0,0.0,,4.0,,0.0,0.0,,0.0
+Midwest Census Region,334413,Sub-sector,Semiconductors and Related Devices,5.0,1172.0,0.0,,1.0,,0.0,0.0,,0.0
+Midwest Census Region,335,Sector,"Electrical Equip., Appliances, and Components",27.0,3786.0,,,12.0,,0.0,0.0,,0.0
+Midwest Census Region,336,Sector,Transportation Equipment,184.0,24909.0,0.0,,88.0,,0.0,,5.0,0.0
+Midwest Census Region,336111,Sub-sector,Automobiles,21.0,2026.0,0.0,,12.0,,0.0,0.0,1.0,0.0
+Midwest Census Region,336112,Sub-sector,Light Trucks and Utility Vehicles,25.0,2259.0,0.0,,16.0,,0.0,0.0,1.0,0.0
+Midwest Census Region,3364,Sub-sector,Aerospace Product and Parts,18.0,2405.0,0.0,,8.0,,0.0,0.0,2.0,0.0
+Midwest Census Region,336411,Sub-sector,Aircraft,4.0,528.0,0.0,,2.0,,0.0,0.0,,0.0
+Midwest Census Region,337,Sector,Furniture and Related Products,18.0,1813.0,0.0,,8.0,,0.0,0.0,,0.0
+Midwest Census Region,339,Sector,Miscellaneous,22.0,3343.0,0.0,,9.0,,,0.0,1.0,0.0
+South Census Region,311,Sector,Food,308.0,23365.0,,,157.0,1.0,,0.0,60.0,
+South Census Region,3112,Sub-sector,Grain and Oilseed Milling,44.0,2848.0,,,24.0,,,0.0,9.0,
+South Census Region,311221,Sub-sector,Wet Corn Milling,9.0,358.0,0.0,,2.0,,,0.0,5.0,0.0
+South Census Region,31131,Sub-sector,Sugar Manufacturing,48.0,266.0,,,10.0,,,0.0,37.0,0.0
+South Census Region,3114,Sub-sector,Fruit and Vegetable Preserving and Specialty Food,23.0,1871.0,0.0,,16.0,,0.0,0.0,,0.0
+South Census Region,3115,Sub-sector,Dairy Product,19.0,2365.0,0.0,,10.0,,0.0,0.0,,0.0
+South Census Region,3116,Sub-sector,Animal Slaughtering and Processing,111.0,9706.0,0.0,,59.0,,0.0,0.0,14.0,0.0
+South Census Region,312,Sector,Beverage and Tobacco Products,52.0,7631.0,,,23.0,,,0.0,1.0,0.0
+South Census Region,3121,Sub-sector,Beverages,46.0,6895.0,0.0,,20.0,,,0.0,1.0,0.0
+South Census Region,3122,Sub-sector,Tobacco,6.0,736.0,,,4.0,,0.0,0.0,,0.0
+South Census Region,313,Sector,Textile Mills,53.0,9776.0,,,16.0,,,0.0,1.0,0.0
+South Census Region,314,Sector,Textile Product Mills,17.0,2231.0,0.0,,9.0,,0.0,0.0,,0.0
+South Census Region,315,Sector,Apparel,3.0,451.0,0.0,,1.0,,0.0,0.0,,0.0
+South Census Region,316,Sector,Leather and Allied Products,,53.0,0.0,0.0,,,0.0,0.0,,0.0
+South Census Region,321,Sector,Wood Products,217.0,12741.0,,1.0,38.0,,0.0,0.0,129.0,0.0
+South Census Region,321113,Sub-sector,Sawmills,101.0,5678.0,,,13.0,,0.0,0.0,65.0,0.0
+South Census Region,3212,Sub-sector,"Veneer, Plywood, and Engineered Woods",70.0,4001.0,,,18.0,,0.0,0.0,37.0,0.0
+South Census Region,321219,Sub-sector,Reconstituted Wood Products,42.0,2734.0,,,12.0,,0.0,0.0,20.0,0.0
+South Census Region,3219,Sub-sector,Other Wood Products,41.0,2773.0,0.0,,6.0,,0.0,0.0,24.0,0.0
+South Census Region,322,Sector,Paper,1413.0,24737.0,1.0,1.0,319.0,,2.0,0.0,957.0,0.0
+South Census Region,322110,Sub-sector,Pulp Mills,,1005.0,,,34.0,,,0.0,,0.0
+South Census Region,322121,Sub-sector,"Paper Mills, except Newsprint",352.0,7240.0,,,90.0,,1.0,0.0,213.0,0.0
+South Census Region,322122,Sub-sector,Newsprint Mills,23.0,2032.0,0.0,,4.0,,0.0,0.0,12.0,0.0
+South Census Region,322130,Sub-sector,Paperboard Mills,743.0,9916.0,,,168.0,,1.0,0.0,519.0,0.0
+South Census Region,323,Sector,Printing and Related Support,21.0,3887.0,0.0,,7.0,,0.0,0.0,,0.0
+South Census Region,324,Sector,Petroleum and Coal Products,2224.0,30130.0,,,622.0,,2.0,0.0,1538.0,114.0
+South Census Region,324110,Sub-sector,Petroleum Refineries,1913.0,28203.0,0.0,,581.0,,0.0,0.0,1210.0,0.0
+South Census Region,324121,Sub-sector,Asphalt Paving Mixture and Block,172.0,561.0,,1.0,14.0,,,0.0,151.0,0.0
+South Census Region,324122,Sub-sector,Asphalt Shingle and Coating Materials,114.0,440.0,0.0,,6.0,,0.0,0.0,108.0,
+South Census Region,324191,Sub-sector,Petroleum Lubricating Oil and Grease Products,22.0,1082.0,0.0,,17.0,,0.0,0.0,1.0,
+South Census Region,324199,Sub-sector,Other Petroleum and Coal Products,4.0,-157.0,0.0,,3.0,,2.0,0.0,68.0,111.0
+South Census Region,325,Sector,Chemicals,5806.0,85109.0,,1.0,2296.0,853.0,,,878.0,578.0
+South Census Region,325110,Sub-sector,Petrochemicals,1460.0,6926.0,0.0,,295.0,386.0,0.0,0.0,347.0,422.0
+South Census Region,325120,Sub-sector,Industrial Gases,214.0,,0.0,,,,0.0,0.0,3.0,25.0
+South Census Region,325180,Sub-sector,Other Basic Inorganic Chemicals,429.0,21063.0,,,209.0,16.0,,,,0.0
+South Census Region,325193,Sub-sector,Ethyl Alcohol,15.0,428.0,0.0,,13.0,,0.0,0.0,,0.0
+South Census Region,325194,Sub-sector,"Cyclic Crudes, Intermediate and Gum and Wood Chemicals",220.0,2738.0,0.0,,109.0,19.0,,0.0,26.0,9.0
+South Census Region,325199,Sub-sector,Other Basic Organic Chemicals,1228.0,12718.0,,,487.0,,2.0,0.0,,88.0
+South Census Region,325211,Sub-sector,Plastics Materials and Resins,1521.0,,0.0,,404.0,,,0.0,,34.0
+South Census Region,325212,Sub-sector,Synthetic Rubber,35.0,1179.0,0.0,,17.0,1.0,,0.0,9.0,0.0
+South Census Region,325220,Sub-sector,Artificial and Synthetic Fibers and Filaments,32.0,2576.0,0.0,,22.0,,,0.0,,0.0
+South Census Region,325311,Sub-sector,Nitrogenous Fertilizers,459.0,2873.0,0.0,,432.0,,0.0,0.0,,0.0
+South Census Region,325312,Sub-sector,Phosphatic Fertilizers,,,,,,,,0.0,,0.0
+South Census Region,3254,Sub-sector,Pharmaceuticals and Medicines,39.0,3369.0,0.0,,14.0,,0.0,0.0,13.0,0.0
+South Census Region,325412,Sub-sector,Pharmaceutical Preparation,25.0,1892.0,0.0,,6.0,,0.0,0.0,12.0,0.0
+South Census Region,325992,Sub-sector,"Photographic Film, Paper, Plate, and Chemicals",2.0,283.0,0.0,,1.0,,0.0,0.0,,0.0
+South Census Region,326,Sector,Plastics and Rubber Products,102.0,19490.0,,,31.0,,0.0,0.0,,0.0
+South Census Region,327,Sector,Nonmetallic Mineral Products,342.0,16443.0,,1.0,151.0,,4.0,,46.0,0.0
+South Census Region,327120,Sub-sector,Clay Building Material and Refractories,30.0,1193.0,0.0,,23.0,,0.0,0.0,1.0,0.0
+South Census Region,327211,Sub-sector,Flat Glass,21.0,667.0,0.0,,17.0,,,0.0,1.0,0.0
+South Census Region,327212,Sub-sector,Other Pressed and Blown Glass and Glassware,15.0,1144.0,0.0,,10.0,,0.0,0.0,1.0,0.0
+South Census Region,327213,Sub-sector,Glass Containers,19.0,1159.0,0.0,,15.0,,0.0,0.0,,0.0
+South Census Region,327215,Sub-sector,Glass Products from Purchased Glass,8.0,1351.0,0.0,,3.0,,0.0,0.0,,0.0
+South Census Region,327310,Sub-sector,Cements,132.0,5251.0,0.0,,26.0,,2.0,,36.0,0.0
+South Census Region,327410,Sub-sector,Lime,40.0,676.0,0.0,,5.0,,1.0,,6.0,0.0
+South Census Region,327420,Sub-sector,Gypsum,31.0,890.0,0.0,,27.0,,0.0,0.0,,0.0
+South Census Region,327993,Sub-sector,Mineral Wool,13.0,1170.0,0.0,,8.0,,,,,0.0
+South Census Region,331,Sector,Primary Metals,417.0,48372.0,0.0,,207.0,,,,10.0,16.0
+South Census Region,331110,Sub-sector,Iron and Steel Mills and Ferroalloys,231.0,25978.0,0.0,,117.0,,,,5.0,15.0
+South Census Region,3312,Sub-sector,Steel Products from Purchased Steel,25.0,3953.0,0.0,,9.0,,0.0,,1.0,0.0
+South Census Region,3313,Sub-sector,Alumina and Aluminum,108.0,11518.0,0.0,,62.0,,0.0,0.0,4.0,
+South Census Region,331314,Sub-sector,Secondary Smelting and Alloying of Aluminum,10.0,225.0,0.0,,8.0,,0.0,0.0,,0.0
+South Census Region,331315,Sub-sector,"Aluminum Sheet, Plate and Foils",40.0,2789.0,0.0,,29.0,,0.0,0.0,,
+South Census Region,331318,Sub-sector,"Other Aluminum Rolling, Drawing and Extruding",9.0,691.0,0.0,,6.0,,0.0,0.0,,0.0
+South Census Region,3314,Sub-sector,"Nonferrous Metals, except Aluminum",34.0,4521.0,0.0,,10.0,,,,1.0,0.0
+South Census Region,331410,Sub-sector,Nonferrous Metal (except Aluminum) Smelting and Refining,17.0,3001.0,0.0,,1.0,,,0.0,1.0,0.0
+South Census Region,3315,Sub-sector,Foundries,19.0,2404.0,0.0,,9.0,,,,,0.0
+South Census Region,331511,Sub-sector,Iron Foundries,8.0,1348.0,0.0,,2.0,,0.0,,,0.0
+South Census Region,331523,Sub-sector,Nonferrous Metal Die-Casting Foundries,5.0,436.0,0.0,,4.0,,0.0,0.0,,0.0
+South Census Region,331524,Sub-sector,"Aluminum Foundries, except Die-Casting",2.0,155.0,0.0,,1.0,,0.0,0.0,,0.0
+South Census Region,332,Sector,Fabricated Metal Products,59.0,7388.0,0.0,,31.0,,,0.0,,0.0
+South Census Region,333,Sector,Machinery,52.0,10446.0,0.0,,15.0,,0.0,0.0,,0.0
+South Census Region,334,Sector,Computer and Electronic Products,33.0,6895.0,0.0,,9.0,,0.0,0.0,,0.0
+South Census Region,334413,Sub-sector,Semiconductors and Related Devices,18.0,4022.0,0.0,,4.0,,0.0,0.0,,0.0
+South Census Region,335,Sector,"Electrical Equip., Appliances, and Components",39.0,4336.0,0.0,,14.0,,0.0,0.0,9.0,0.0
+South Census Region,336,Sector,Transportation Equipment,105.0,16718.0,,,39.0,,0.0,0.0,2.0,0.0
+South Census Region,336111,Sub-sector,Automobiles,12.0,1749.0,0.0,,5.0,,0.0,0.0,,0.0
+South Census Region,336112,Sub-sector,Light Trucks and Utility Vehicles,16.0,1975.0,0.0,,9.0,,0.0,0.0,,0.0
+South Census Region,3364,Sub-sector,Aerospace Product and Parts,18.0,3449.0,0.0,,5.0,,0.0,0.0,1.0,0.0
+South Census Region,336411,Sub-sector,Aircraft,7.0,1345.0,0.0,,1.0,,0.0,0.0,1.0,0.0
+South Census Region,337,Sector,Furniture and Related Products,12.0,1767.0,0.0,,4.0,,,0.0,,0.0
+South Census Region,339,Sector,Miscellaneous,17.0,3052.0,0.0,,6.0,,0.0,0.0,,0.0
+West Census Region,311,Sector,Food,286.0,27676.0,0.0,1.0,151.0,1.0,,,,0.0
+West Census Region,3112,Sub-sector,Grain and Oilseed Milling,10.0,860.0,0.0,,6.0,,0.0,0.0,,0.0
+West Census Region,311221,Sub-sector,Wet Corn Milling,2.0,76.0,0.0,,2.0,,0.0,0.0,,0.0
+West Census Region,31131,Sub-sector,Sugar Manufacturing,21.0,265.0,0.0,,13.0,,,,2.0,0.0
+West Census Region,3114,Sub-sector,Fruit and Vegetable Preserving and Specialty Food,62.0,3610.0,0.0,,47.0,,0.0,0.0,1.0,0.0
+West Census Region,3115,Sub-sector,Dairy Product,40.0,3328.0,0.0,,26.0,,0.0,0.0,1.0,0.0
+West Census Region,3116,Sub-sector,Animal Slaughtering and Processing,,,0.0,,20.0,,0.0,0.0,,0.0
+West Census Region,312,Sector,Beverage and Tobacco Products,24.0,3474.0,0.0,,11.0,,0.0,0.0,,0.0
+West Census Region,3121,Sub-sector,Beverages,24.0,3472.0,0.0,,11.0,,0.0,0.0,,0.0
+West Census Region,3122,Sub-sector,Tobacco,,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+West Census Region,313,Sector,Textile Mills,2.0,234.0,0.0,0.0,1.0,,0.0,0.0,,0.0
+West Census Region,314,Sector,Textile Product Mills,,163.0,0.0,0.0,,,0.0,0.0,0.0,0.0
+West Census Region,315,Sector,Apparel,,51.0,0.0,0.0,,,0.0,0.0,0.0,0.0
+West Census Region,316,Sector,Leather and Allied Products,,17.0,0.0,0.0,,,0.0,0.0,,0.0
+West Census Region,321,Sector,Wood Products,80.0,3473.0,,,12.0,,0.0,0.0,52.0,0.0
+West Census Region,321113,Sub-sector,Sawmills,46.0,708.0,0.0,,3.0,,0.0,0.0,39.0,0.0
+West Census Region,3212,Sub-sector,"Veneer, Plywood, and Engineered Woods",27.0,1668.0,0.0,,7.0,,0.0,0.0,13.0,0.0
+West Census Region,321219,Sub-sector,Reconstituted Wood Products,10.0,840.0,0.0,,3.0,,0.0,0.0,4.0,0.0
+West Census Region,3219,Sub-sector,Other Wood Products,6.0,993.0,0.0,,2.0,,0.0,0.0,,0.0
+West Census Region,322,Sector,Paper,160.0,8334.0,,,52.0,,0.0,0.0,76.0,0.0
+West Census Region,322110,Sub-sector,Pulp Mills,7.0,88.0,,0.0,0.0,0.0,0.0,0.0,6.0,0.0
+West Census Region,322121,Sub-sector,"Paper Mills, except Newsprint",54.0,2084.0,0.0,,27.0,,0.0,0.0,19.0,0.0
+West Census Region,322122,Sub-sector,Newsprint Mills,11.0,2915.0,0.0,,1.0,,0.0,0.0,,0.0
+West Census Region,322130,Sub-sector,Paperboard Mills,76.0,2160.0,,,17.0,,0.0,0.0,51.0,0.0
+West Census Region,323,Sector,Printing and Related Support,4.0,782.0,0.0,,1.0,,0.0,0.0,,0.0
+West Census Region,324,Sector,Petroleum and Coal Products,965.0,8841.0,,,247.0,,0.0,0.0,672.0,10.0
+West Census Region,324110,Sub-sector,Petroleum Refineries,842.0,8389.0,,,235.0,,0.0,0.0,556.0,0.0
+West Census Region,324121,Sub-sector,Asphalt Paving Mixture and Block,86.0,280.0,,,8.0,,0.0,0.0,74.0,0.0
+West Census Region,324122,Sub-sector,Asphalt Shingle and Coating Materials,,124.0,0.0,,2.0,,0.0,0.0,,0.0
+West Census Region,324191,Sub-sector,Petroleum Lubricating Oil and Grease Products,1.0,19.0,0.0,0.0,1.0,,0.0,0.0,0.0,0.0
+West Census Region,324199,Sub-sector,Other Petroleum and Coal Products,,30.0,0.0,,,,0.0,0.0,,10.0
+West Census Region,325,Sector,Chemicals,170.0,11992.0,0.0,,88.0,,2.0,0.0,5.0,2.0
+West Census Region,325110,Sub-sector,Petrochemicals,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+West Census Region,325120,Sub-sector,Industrial Gases,39.0,,0.0,0.0,,,0.0,0.0,,2.0
+West Census Region,325180,Sub-sector,Other Basic Inorganic Chemicals,66.0,3254.0,0.0,,18.0,,2.0,0.0,,0.0
+West Census Region,325193,Sub-sector,Ethyl Alcohol,14.0,412.0,0.0,,12.0,,0.0,0.0,1.0,0.0
+West Census Region,325194,Sub-sector,"Cyclic Crudes, Intermediate and Gum and Wood Chemicals",3.0,8.0,0.0,,2.0,,,0.0,,0.0
+West Census Region,325199,Sub-sector,Other Basic Organic Chemicals,7.0,738.0,0.0,,4.0,,0.0,0.0,1.0,0.0
+West Census Region,325211,Sub-sector,Plastics Materials and Resins,2.0,292.0,0.0,,1.0,,0.0,0.0,,0.0
+West Census Region,325212,Sub-sector,Synthetic Rubber,,12.0,0.0,0.0,,,0.0,0.0,,0.0
+West Census Region,325220,Sub-sector,Artificial and Synthetic Fibers and Filaments,,9.0,0.0,0.0,,,0.0,0.0,0.0,0.0
+West Census Region,325311,Sub-sector,Nitrogenous Fertilizers,13.0,459.0,0.0,,11.0,,0.0,0.0,,0.0
+West Census Region,325312,Sub-sector,Phosphatic Fertilizers,,,0.0,,,,0.0,0.0,,0.0
+West Census Region,3254,Sub-sector,Pharmaceuticals and Medicines,9.0,1397.0,0.0,,4.0,,0.0,0.0,,0.0
+West Census Region,325412,Sub-sector,Pharmaceutical Preparation,5.0,738.0,0.0,,2.0,,0.0,0.0,,0.0
+West Census Region,325992,Sub-sector,"Photographic Film, Paper, Plate, and Chemicals",2.0,173.0,0.0,,1.0,,0.0,0.0,,0.0
+West Census Region,326,Sector,Plastics and Rubber Products,17.0,3370.0,0.0,,,,0.0,0.0,,0.0
+West Census Region,327,Sector,Nonmetallic Mineral Products,179.0,6199.0,0.0,1.0,49.0,,3.0,,46.0,0.0
+West Census Region,327120,Sub-sector,Clay Building Material and Refractories,2.0,78.0,0.0,,2.0,,0.0,0.0,,0.0
+West Census Region,327211,Sub-sector,Flat Glass,6.0,167.0,0.0,,5.0,,0.0,0.0,,0.0
+West Census Region,327212,Sub-sector,Other Pressed and Blown Glass and Glassware,1.0,78.0,0.0,,1.0,,0.0,0.0,,0.0
+West Census Region,327213,Sub-sector,Glass Containers,12.0,882.0,0.0,,9.0,,0.0,0.0,,0.0
+West Census Region,327215,Sub-sector,Glass Products from Purchased Glass,2.0,313.0,0.0,,1.0,,0.0,0.0,,0.0
+West Census Region,327310,Sub-sector,Cements,64.0,2288.0,0.0,,9.0,,1.0,,21.0,0.0
+West Census Region,327410,Sub-sector,Lime,14.0,185.0,0.0,,,,,,3.0,0.0
+West Census Region,327420,Sub-sector,Gypsum,11.0,250.0,0.0,,9.0,,0.0,0.0,,0.0
+West Census Region,327993,Sub-sector,Mineral Wool,4.0,519.0,0.0,,2.0,,0.0,0.0,,0.0
+West Census Region,331,Sector,Primary Metals,89.0,11983.0,0.0,,41.0,,,,4.0,0.0
+West Census Region,331110,Sub-sector,Iron and Steel Mills and Ferroalloys,29.0,3339.0,0.0,,16.0,,,0.0,,0.0
+West Census Region,3312,Sub-sector,Steel Products from Purchased Steel,1.0,187.0,0.0,,,,0.0,0.0,,0.0
+West Census Region,3313,Sub-sector,Alumina and Aluminum,27.0,4587.0,0.0,,8.0,,0.0,0.0,3.0,0.0
+West Census Region,331314,Sub-sector,Secondary Smelting and Alloying of Aluminum,2.0,230.0,0.0,,1.0,,0.0,0.0,,0.0
+West Census Region,331315,Sub-sector,"Aluminum Sheet, Plate and Foils",5.0,445.0,0.0,,4.0,,0.0,0.0,,0.0
+West Census Region,331318,Sub-sector,"Other Aluminum Rolling, Drawing and Extruding",3.0,247.0,0.0,,2.0,,0.0,0.0,,0.0
+West Census Region,3314,Sub-sector,"Nonferrous Metals, except Aluminum",24.0,3083.0,0.0,,12.0,,0.0,0.0,1.0,0.0
+West Census Region,331410,Sub-sector,Nonferrous Metal (except Aluminum) Smelting and Refining,19.0,2292.0,0.0,,11.0,,0.0,0.0,,0.0
+West Census Region,3315,Sub-sector,Foundries,8.0,787.0,0.0,,4.0,,0.0,,,0.0
+West Census Region,331511,Sub-sector,Iron Foundries,2.0,132.0,0.0,,1.0,,0.0,,,0.0
+West Census Region,331523,Sub-sector,Nonferrous Metal Die-Casting Foundries,2.0,200.0,0.0,,1.0,,0.0,0.0,,0.0
+West Census Region,331524,Sub-sector,"Aluminum Foundries, except Die-Casting",1.0,93.0,0.0,,1.0,,0.0,0.0,,0.0
+West Census Region,332,Sector,Fabricated Metal Products,27.0,4325.0,0.0,,11.0,,0.0,0.0,,0.0
+West Census Region,333,Sector,Machinery,9.0,1235.0,0.0,,4.0,,0.0,0.0,,0.0
+West Census Region,334,Sector,Computer and Electronic Products,39.0,7785.0,0.0,,11.0,,0.0,0.0,,0.0
+West Census Region,334413,Sub-sector,Semiconductors and Related Devices,25.0,5398.0,0.0,,7.0,,0.0,0.0,,0.0
+West Census Region,335,Sector,"Electrical Equip., Appliances, and Components",7.0,1397.0,0.0,,,,0.0,0.0,,0.0
+West Census Region,336,Sector,Transportation Equipment,26.0,4158.0,0.0,,10.0,,0.0,0.0,1.0,0.0
+West Census Region,336111,Sub-sector,Automobiles,1.0,250.0,0.0,,,,0.0,0.0,,0.0
+West Census Region,336112,Sub-sector,Light Trucks and Utility Vehicles,,3.0,0.0,0.0,,,0.0,0.0,0.0,0.0
+West Census Region,3364,Sub-sector,Aerospace Product and Parts,20.0,2978.0,0.0,,9.0,,0.0,0.0,1.0,0.0
+West Census Region,336411,Sub-sector,Aircraft,5.0,680.0,0.0,,2.0,,0.0,0.0,1.0,0.0
+West Census Region,337,Sector,Furniture and Related Products,3.0,514.0,0.0,0.0,1.0,,0.0,0.0,,0.0
+West Census Region,339,Sector,Miscellaneous,5.0,1007.0,0.0,,1.0,,0.0,0.0,,0.0

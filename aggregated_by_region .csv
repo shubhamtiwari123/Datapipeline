@@ -1,0 +1,16 @@
+Region,NAICS_Type,Total_TBtu,Net_Electricity_MkWh,Residual_Fuel_Oil_Mbbl,Distillate_Fuel_Oil_Mbbl,Natural_Gas_Bcf,HGL_excl_NatGas_Mbbl,Coal_Mst,Coke_and_Breeze_Mst,Other_TBtu,Shipments_Onsite_TBtu
+Midwest Census Region,Region Total,4301.0,244304.0,0.0,2.0,1862.0,31.0,12.0,10.0,802.0,61.0
+Midwest Census Region,Sector,4301.0,244304.0,0.0,2.0,1862.0,31.0,12.0,10.0,802.0,61.0
+Midwest Census Region,Sub-sector,3401.0,156877.0,0.0,0.0,1472.0,1.0,13.0,10.0,663.0,60.0
+Northeast Census Region,Region Total,1224.0,68487.0,0.0,1.0,497.0,,6.0,0.0,365.0,86.0
+Northeast Census Region,Sector,1224.0,68487.0,0.0,1.0,497.0,,6.0,0.0,365.0,86.0
+Northeast Census Region,Sub-sector,935.0,40964.0,0.0,0.0,385.0,0.0,6.0,0.0,331.0,86.0
+South Census Region,Region Total,11292.0,335018.0,1.0,4.0,3995.0,854.0,8.0,0.0,3631.0,708.0
+South Census Region,Sector,11292.0,335018.0,1.0,4.0,3995.0,854.0,8.0,0.0,3631.0,708.0
+South Census Region,Sub-sector,10470.0,229658.0,0.0,1.0,3536.0,422.0,9.0,0.0,2963.0,704.0
+Total United States,Region Total,18906.0,759513.0,9.0,16.0,7054.0,897.0,41.0,10.0,5683.0,867.0
+Total United States,Sector,18906.0,759513.0,9.0,16.0,7054.0,897.0,41.0,10.0,5683.0,867.0
+Total United States,Sub-sector,17339.0,537932.0,8.0,5.0,5811.0,554.0,41.0,10.0,5518.0,863.0
+West Census Region,Region Total,2092.0,107010.0,0.0,2.0,691.0,1.0,5.0,0.0,856.0,12.0
+West Census Region,Sector,2092.0,107010.0,0.0,2.0,691.0,1.0,5.0,0.0,856.0,12.0
+West Census Region,Sub-sector,1775.0,69094.0,0.0,0.0,603.0,0.0,3.0,0.0,798.0,12.0
